@@ -11,3 +11,4 @@ free-weekend-1
 free-weekend-2
 06b-the-world-it-knew
 07-faith
+08-for-readers
