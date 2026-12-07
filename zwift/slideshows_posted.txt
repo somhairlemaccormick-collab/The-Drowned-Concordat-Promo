@@ -9,3 +9,4 @@ etape-2016-tricolore
 klim-classic-2022
 etape-2025-banana
 amstel-2022-cobbles
+amstel-2025-finish
