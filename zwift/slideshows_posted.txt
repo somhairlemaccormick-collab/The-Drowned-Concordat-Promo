@@ -13,3 +13,4 @@ amstel-2025-finish
 etape-2016-dawn-start
 amstel-2025-faces
 amstel-2022-village-lanes
+etape-2022-galibier-lake
