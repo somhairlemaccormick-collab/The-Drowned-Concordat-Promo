@@ -15,3 +15,4 @@ amstel-2025-faces
 amstel-2022-village-lanes
 etape-2022-galibier-lake
 amstel-2025-bunch
+etape-2025-mountain-finish
